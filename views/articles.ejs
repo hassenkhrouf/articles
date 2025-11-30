@@ -1,0 +1,24 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Articles</h1>
+    <ul>
+        <% articles.forEach(function(article) { %>
+            <li>
+                <h2><%= article.title %></h2>
+                <p><%= article.content %></p>
+            </li>
+        <% }); %>
+    </ul>
+    <a href="/addArticle">Add Article</a>
+    <a href="/">Home</a>
+    <a href="/file">File</a>
+    <a href="/articles">Articles</a>
+    
+
+</body>
+</html>
